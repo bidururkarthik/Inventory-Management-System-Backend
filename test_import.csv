@@ -1,0 +1,5 @@
+id,name,unit,category,brand,stock,status,image
+1,Product A,Kg,Grold,BrandX,120,Active,https://example.com/image1.jpg
+2,Product B,Litre,Be,BrandY,85,Active,https://example.com/image2.jpg
+3,Product C,Piece,Elec,BrandZ,40,Inactive,https://example.com/image3.jpg
+4,Product D,Box,Stationery,BrandM,200,Active,https://example.com/image4.jpg
